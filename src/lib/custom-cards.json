@@ -1,0 +1,722 @@
+[
+  {
+    "id": "apex-solaris-ex",
+    "name": "Solaris ex",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 2", "EX"],
+    "hp": "180",
+    "types": ["Fire"],
+    "evolvesFrom": "Pyrosaur",
+    "number": "001",
+    "artist": "Aether Digital",
+    "rarity": "⭐3 ex",
+    "flavorText": "Born in the core of a dying solar flare, Solaris radiates pure plasma that can melt titanium in seconds.",
+    "images": {
+      "small": "/cards/solaris.png",
+      "large": "/cards/solaris.png"
+    },
+    "abilities": [
+      { "name": "Solar Aura", "text": "Once during your turn, you may move 1 Solar Energy from your other Aethermon to this Aethermon.", "type": "Ability" }
+    ],
+    "attacks": [
+      { "name": "Solar Burn", "damage": "80", "cost": ["Fire", "Colorless"], "convertedEnergyCost": 2, "text": "Discard 1 Energy attached to this Aethermon." },
+      { "name": "Supernova Burst", "damage": "180", "cost": ["Fire", "Fire", "Colorless", "Colorless"], "convertedEnergyCost": 4, "text": "This Aethermon also does 30 damage to itself." }
+    ],
+    "weaknesses": [{ "type": "Water", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-ignisaur",
+    "name": "Ignisaur",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "60",
+    "types": ["Fire"],
+    "evolvesTo": ["Pyrosaur"],
+    "number": "002",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "Its tail glows with a gentle spark. It spends its days basking in volcanic ash to store thermal energy.",
+    "images": {
+      "small": "/cards/ignisaur.png",
+      "large": "/cards/ignisaur.png"
+    },
+    "attacks": [
+      { "name": "Warm Singe", "damage": "20", "cost": ["Fire"], "convertedEnergyCost": 1 }
+    ],
+    "weaknesses": [{ "type": "Water", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-pyrosaur",
+    "name": "Pyrosaur",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "90",
+    "types": ["Fire"],
+    "evolvesFrom": "Ignisaur",
+    "evolvesTo": ["Solaris ex"],
+    "number": "003",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "As it grows, the flames on its back intensify. It can breathe fire hot enough to crack solid bedrock.",
+    "images": {
+      "small": "/cards/solaris.png",
+      "large": "/cards/solaris.png"
+    },
+    "attacks": [
+      { "name": "Flame Slash", "damage": "50", "cost": ["Fire", "Colorless"], "convertedEnergyCost": 2, "text": "" }
+    ],
+    "weaknesses": [{ "type": "Water", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-cinderclaw",
+    "name": "Cinderclaw",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "70",
+    "types": ["Fire"],
+    "evolvesTo": ["Blazefox"],
+    "number": "004",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "A quick-footed creature that leaves smoldering footprints wherever it runs.",
+    "images": {
+      "small": "/cards/ignisaur.png",
+      "large": "/cards/ignisaur.png"
+    },
+    "attacks": [
+      { "name": "Scratch", "damage": "10", "cost": ["Colorless"], "convertedEnergyCost": 1 },
+      { "name": "Coal Toss", "damage": "30", "cost": ["Fire"], "convertedEnergyCost": 1 }
+    ],
+    "weaknesses": [{ "type": "Water", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-blazefox",
+    "name": "Blazefox",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "100",
+    "types": ["Fire"],
+    "evolvesFrom": "Cinderclaw",
+    "number": "005",
+    "artist": "Aether Digital",
+    "rarity": "Rare",
+    "flavorText": "Elegant and mischievous. It surrounds itself with floating embers to disorient its attackers.",
+    "images": {
+      "small": "/cards/solaris.png",
+      "large": "/cards/solaris.png"
+    },
+    "attacks": [
+      { "name": "Flicker Step", "damage": "40", "cost": ["Colorless", "Colorless"], "convertedEnergyCost": 2, "text": "Flip a coin. If heads, prevent all damage done to this Aethermon during your opponent's next turn." },
+      { "name": "Fire Vortex", "damage": "80", "cost": ["Fire", "Fire", "Colorless"], "convertedEnergyCost": 3 }
+    ],
+    "weaknesses": [{ "type": "Water", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-voltcore-ex",
+    "name": "Voltcore ex",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic", "EX"],
+    "hp": "140",
+    "types": ["Lightning"],
+    "number": "006",
+    "artist": "Aether Digital",
+    "rarity": "⭐3 ex",
+    "flavorText": "An energetic elemental whose core constantly discharges high-voltage electrical fields.",
+    "images": {
+      "small": "/cards/voltcore.png",
+      "large": "/cards/voltcore.png"
+    },
+    "abilities": [
+      { "name": "Overcharge", "text": "Once during your turn, you may attach 1 extra Storm Energy from your hand to this Aethermon.", "type": "Ability" }
+    ],
+    "attacks": [
+      { "name": "Static Shock", "damage": "40", "cost": ["Lightning"], "convertedEnergyCost": 1, "text": "Flip a coin. If heads, your opponent's Active Aethermon is now Paralyzed." },
+      { "name": "Thunderstorm Cannon", "damage": "120", "cost": ["Lightning", "Lightning", "Colorless"], "convertedEnergyCost": 3, "text": "Discard all Storm Energy attached to this Aethermon." }
+    ],
+    "weaknesses": [{ "type": "Fighting", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-stormchaser",
+    "name": "Stormchaser",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "60",
+    "types": ["Lightning"],
+    "evolvesTo": ["Thunderclap"],
+    "number": "007",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "It runs across clouds during thunderous storms, absorbing lightning strikes with its horns.",
+    "images": {
+      "small": "/cards/stormchaser.png",
+      "large": "/cards/stormchaser.png"
+    },
+    "attacks": [
+      { "name": "Charge Up", "damage": "10", "cost": ["Lightning"], "convertedEnergyCost": 1, "text": "Search your deck for a Storm Energy card and attach it to this Aethermon." }
+    ],
+    "weaknesses": [{ "type": "Fighting", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-thunderclap",
+    "name": "Thunderclap",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "90",
+    "types": ["Lightning"],
+    "evolvesFrom": "Stormchaser",
+    "number": "008",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "Capable of producing loud cracks of sound that can temporarily deafen foes.",
+    "images": {
+      "small": "/cards/voltcore.png",
+      "large": "/cards/voltcore.png"
+    },
+    "attacks": [
+      { "name": "Volt Rush", "damage": "60", "cost": ["Lightning", "Colorless"], "convertedEnergyCost": 2, "text": "This Aethermon also does 10 damage to itself." }
+    ],
+    "weaknesses": [{ "type": "Fighting", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-sparky",
+    "name": "Sparky",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "50",
+    "types": ["Lightning"],
+    "number": "009",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "A friendly puffball of electrical fuzz that rolls around seeking light sockets.",
+    "images": {
+      "small": "/cards/sparky.png",
+      "large": "/cards/sparky.png"
+    },
+    "attacks": [
+      { "name": "Spark Bolt", "damage": "20", "cost": ["Lightning"], "convertedEnergyCost": 1, "text": "" },
+      { "name": "Nuzzle", "damage": "10", "cost": ["Colorless"], "convertedEnergyCost": 1, "text": "Flip a coin. If heads, your opponent's Active Aethermon is now Paralyzed." }
+    ],
+    "weaknesses": [{ "type": "Fighting", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-aquafire-ex",
+    "name": "Aquafire ex",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1", "EX"],
+    "hp": "160",
+    "types": ["Water"],
+    "evolvesFrom": "Squidflow",
+    "number": "010",
+    "artist": "Aether Digital",
+    "rarity": "⭐2 ex",
+    "flavorText": "A unique hydro-elemental that sprays superheated boiling water at high pressure.",
+    "images": {
+      "small": "/cards/aquafire.png",
+      "large": "/cards/aquafire.png"
+    },
+    "attacks": [
+      { "name": "Steam Spray", "damage": "50", "cost": ["Water", "Colorless"], "convertedEnergyCost": 2, "text": "Your opponent's Active Aethermon is now Burned." },
+      { "name": "Scalding Torrent", "damage": "120", "cost": ["Water", "Water", "Colorless"], "convertedEnergyCost": 3, "text": "Discard 1 Energy attached to this Aethermon." }
+    ],
+    "weaknesses": [{ "type": "Lightning", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-leviathan",
+    "name": "Leviathan",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 2"],
+    "hp": "170",
+    "types": ["Water"],
+    "evolvesFrom": "Tidepacer",
+    "number": "011",
+    "artist": "Aether Digital",
+    "rarity": "Rare",
+    "flavorText": "The ancient monarch of the oceanic abysses. It summons gigantic whirlpools with its tail.",
+    "images": {
+      "small": "/cards/aquafire.png",
+      "large": "/cards/aquafire.png"
+    },
+    "abilities": [
+      { "name": "Deep Pressure", "text": "As long as this Aethermon is your Active Aethermon, your opponent's Aethermon attacks do 20 less damage.", "type": "Ability" }
+    ],
+    "attacks": [
+      { "name": "Tidal Wave", "damage": "90", "cost": ["Water", "Water", "Colorless"], "convertedEnergyCost": 3, "text": "" },
+      { "name": "Aqua Impact", "damage": "140", "cost": ["Water", "Water", "Water", "Colorless"], "convertedEnergyCost": 4, "text": "This Aethermon can't attack during your next turn." }
+    ],
+    "weaknesses": [{ "type": "Lightning", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-squidflow",
+    "name": "Squidflow",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "60",
+    "types": ["Water"],
+    "evolvesTo": ["Aquafire ex"],
+    "number": "012",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "A gelatinous squid that floats peacefully, discharging luminous blue ink to hide.",
+    "images": {
+      "small": "/cards/aquafire.png",
+      "large": "/cards/aquafire.png"
+    },
+    "attacks": [
+      { "name": "Ink Squirt", "damage": "10", "cost": ["Colorless"], "convertedEnergyCost": 1 },
+      { "name": "Water Jet", "damage": "25", "cost": ["Water"], "convertedEnergyCost": 1 }
+    ],
+    "weaknesses": [{ "type": "Lightning", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-tidepacer",
+    "name": "Tidepacer",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "90",
+    "types": ["Water"],
+    "evolvesFrom": "Squidflow",
+    "evolvesTo": ["Leviathan"],
+    "number": "013",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "It moves along tidal currents, leaping gracefully through the waves to capture food.",
+    "images": {
+      "small": "/cards/aquafire.png",
+      "large": "/cards/aquafire.png"
+    },
+    "attacks": [
+      { "name": "Water Pulse", "damage": "40", "cost": ["Water", "Colorless"], "convertedEnergyCost": 2, "text": "Your opponent's Active Aethermon is now Confused." }
+    ],
+    "weaknesses": [{ "type": "Lightning", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-coralhorn",
+    "name": "Coralhorn",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "70",
+    "types": ["Water"],
+    "number": "014",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "Its hard coral growth is sharp enough to pierce iron ship hulls when threatened.",
+    "images": {
+      "small": "/cards/aquafire.png",
+      "large": "/cards/aquafire.png"
+    },
+    "attacks": [
+      { "name": "Pinch", "damage": "20", "cost": ["Colorless"], "convertedEnergyCost": 1 },
+      { "name": "Horn Splash", "damage": "40", "cost": ["Water", "Colorless"], "convertedEnergyCost": 2 }
+    ],
+    "weaknesses": [{ "type": "Lightning", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-nebulon-ex",
+    "name": "Nebulon ex",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic", "EX"],
+    "hp": "150",
+    "types": ["Psychic"],
+    "number": "015",
+    "artist": "Aether Digital",
+    "rarity": "⭐3 ex",
+    "flavorText": "A mysterious spectral guardian from deep space. It controls gravitational singularities at will.",
+    "images": {
+      "small": "/cards/nebulon.png",
+      "large": "/cards/nebulon.png"
+    },
+    "abilities": [
+      { "name": "Gravity Well", "text": "Your opponent's Active Aethermon's Retreat Cost is increased by 1 Colorless Energy.", "type": "Ability" }
+    ],
+    "attacks": [
+      { "name": "Psy-Glow", "damage": "30", "cost": ["Psychic"], "convertedEnergyCost": 1, "text": "" },
+      { "name": "Cosmic Singularity", "damage": "130", "cost": ["Psychic", "Psychic", "Colorless"], "convertedEnergyCost": 3, "text": "Move 1 Energy from your opponent's Active Aethermon to one of their Benched Aethermon." }
+    ],
+    "weaknesses": [{ "type": "Darkness", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-astralfin",
+    "name": "Astralfin",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "60",
+    "types": ["Psychic"],
+    "evolvesTo": ["Voidstalker"],
+    "number": "016",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "It glows in dark caverns, emitting psychic pulses to navigate tunnels and communicate.",
+    "images": {
+      "small": "/cards/astralfin.png",
+      "large": "/cards/astralfin.png"
+    },
+    "attacks": [
+      { "name": "Mind Trick", "damage": "10", "cost": ["Psychic"], "convertedEnergyCost": 1, "text": "Look at the top card of your opponent's deck." }
+    ],
+    "weaknesses": [{ "type": "Darkness", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-voidstalker",
+    "name": "Voidstalker",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "90",
+    "types": ["Psychic"],
+    "evolvesFrom": "Astralfin",
+    "number": "017",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "Able to phase in and out of reality, making it incredibly hard to locate in battles.",
+    "images": {
+      "small": "/cards/nebulon.png",
+      "large": "/cards/nebulon.png"
+    },
+    "attacks": [
+      { "name": "Void Wave", "damage": "60", "cost": ["Psychic", "Colorless"], "convertedEnergyCost": 2, "text": "Put 1 damage counter on each of your opponent's Benched Aethermon." }
+    ],
+    "weaknesses": [{ "type": "Darkness", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-sporepuff",
+    "name": "Sporepuff",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "50",
+    "types": ["Grass"],
+    "evolvesTo": ["Leaftrail"],
+    "number": "018",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "A tiny floating moss creature that spreads sleep-inducing spores when it is startled.",
+    "images": {
+      "small": "/cards/sporepuff.png",
+      "large": "/cards/sporepuff.png"
+    },
+    "attacks": [
+      { "name": "Puff", "damage": "15", "cost": ["Grass"], "convertedEnergyCost": 1, "text": "Flip a coin. If heads, your opponent's Active Aethermon is now Asleep." }
+    ],
+    "weaknesses": [{ "type": "Fire", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-floradon-ex",
+    "name": "Floradon ex",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 2", "EX"],
+    "hp": "180",
+    "types": ["Grass"],
+    "evolvesFrom": "Leaftrail",
+    "number": "019",
+    "artist": "Aether Digital",
+    "rarity": "⭐3 ex",
+    "flavorText": "A titanic walking forest sentinel. Its footsteps revitalize barren soil, growing flowers.",
+    "images": {
+      "small": "/cards/floradon.png",
+      "large": "/cards/floradon.png"
+    },
+    "abilities": [
+      { "name": "Verdant Growth", "text": "Once during your turn, heal 20 damage from each of your Grass Aethermon.", "type": "Ability" }
+    ],
+    "attacks": [
+      { "name": "Leaf Blade", "damage": "60", "cost": ["Grass", "Colorless"], "convertedEnergyCost": 2, "text": "Flip a coin. If heads, this attack does 30 more damage." },
+      { "name": "Forest Cataclysm", "damage": "160", "cost": ["Grass", "Grass", "Colorless", "Colorless"], "convertedEnergyCost": 4, "text": "Heal 30 damage from this Aethermon." }
+    ],
+    "weaknesses": [{ "type": "Fire", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-leaftrail",
+    "name": "Leaftrail",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "90",
+    "types": ["Grass"],
+    "evolvesFrom": "Sporepuff",
+    "evolvesTo": ["Floradon ex"],
+    "number": "020",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "It moves quietly through ancient woodlands, perfectly camouflaged among the foliage.",
+    "images": {
+      "small": "/cards/floradon.png",
+      "large": "/cards/floradon.png"
+    },
+    "attacks": [
+      { "name": "Leaf Cutter", "damage": "45", "cost": ["Grass", "Colorless"], "convertedEnergyCost": 2, "text": "" }
+    ],
+    "weaknesses": [{ "type": "Fire", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-bouldermite",
+    "name": "Bouldermite",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "70",
+    "types": ["Fighting"],
+    "evolvesTo": ["Terrosaur"],
+    "number": "021",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "It has a mineral shell that hardens over centuries, shielding it from physical impacts.",
+    "images": {
+      "small": "/cards/terrosaur.png",
+      "large": "/cards/terrosaur.png"
+    },
+    "attacks": [
+      { "name": "Rock Smash", "damage": "30", "cost": ["Fighting"], "convertedEnergyCost": 1, "text": "Flip a coin. If heads, this attack does 10 more damage." }
+    ],
+    "weaknesses": [{ "type": "Grass", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-terrosaur",
+    "name": "Terrosaur",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "110",
+    "types": ["Fighting"],
+    "evolvesFrom": "Bouldermite",
+    "number": "022",
+    "artist": "Aether Digital",
+    "rarity": "Rare",
+    "flavorText": "A massive terrestrial protector that guards ancient ruins. Its strikes trigger local earthquakes.",
+    "images": {
+      "small": "/cards/terrosaur.png",
+      "large": "/cards/terrosaur.png"
+    },
+    "attacks": [
+      { "name": "Stomp", "damage": "50", "cost": ["Fighting", "Colorless"], "convertedEnergyCost": 2, "text": "Flip a coin. If heads, this attack does 20 more damage." },
+      { "name": "Terra Impact", "damage": "90", "cost": ["Fighting", "Fighting", "Colorless"], "convertedEnergyCost": 3, "text": "This attack also does 10 damage to each Benched Aethermon (both yours and your opponent's)." }
+    ],
+    "weaknesses": [{ "type": "Grass", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-zephyrin-ex",
+    "name": "Zephyrin ex",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic", "EX"],
+    "hp": "120",
+    "types": ["Colorless"],
+    "number": "023",
+    "artist": "Aether Digital",
+    "rarity": "⭐2 ex",
+    "flavorText": "An aerial beast that rides high-altitude jetstreams, moving faster than sound waves.",
+    "images": {
+      "small": "/cards/zephyrin.png",
+      "large": "/cards/zephyrin.png"
+    },
+    "abilities": [
+      { "name": "Tailwind", "text": "Each of your Aethermon's Retreat Cost is reduced by 1 Colorless Energy.", "type": "Ability" }
+    ],
+    "attacks": [
+      { "name": "Wing Attack", "damage": "30", "cost": ["Colorless", "Colorless"], "convertedEnergyCost": 2, "text": "" },
+      { "name": "Hurricane Sweep", "damage": "90", "cost": ["Colorless", "Colorless", "Colorless"], "convertedEnergyCost": 3, "text": "Your opponent switches their Active Aethermon with one of their Benched Aethermon." }
+    ],
+    "retreatCost": [],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-galebird",
+    "name": "Galebird",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "50",
+    "types": ["Colorless"],
+    "evolvesTo": ["Stormfeather"],
+    "number": "024",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "A quick flying creature that utilizes wind shears to soar effortlessly without fatigue.",
+    "images": {
+      "small": "/cards/zephyrin.png",
+      "large": "/cards/zephyrin.png"
+    },
+    "attacks": [
+      { "name": "Peck", "damage": "10", "cost": ["Colorless"], "convertedEnergyCost": 1 },
+      { "name": "Wind Gust", "damage": "25", "cost": ["Colorless", "Colorless"], "convertedEnergyCost": 2 }
+    ],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-stormfeather",
+    "name": "Stormfeather",
+    "supertype": "Pokémon",
+    "subtypes": ["Stage 1"],
+    "hp": "80",
+    "types": ["Colorless"],
+    "evolvesFrom": "Galebird",
+    "number": "025",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "Its steel-like feathers deflect strikes in mid-air, making it a formidable airborne combatant.",
+    "images": {
+      "small": "/cards/zephyrin.png",
+      "large": "/cards/zephyrin.png"
+    },
+    "attacks": [
+      { "name": "Air Slash", "damage": "50", "cost": ["Colorless", "Colorless", "Colorless"], "convertedEnergyCost": 3, "text": "Discard 1 Energy attached to this Aethermon." }
+    ],
+    "retreatCost": [],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-prismadon-ex",
+    "name": "Prismadon ex",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic", "EX"],
+    "hp": "170",
+    "types": ["Psychic"],
+    "number": "026",
+    "artist": "Aether Digital",
+    "rarity": "⭐3 ex",
+    "flavorText": "A legendary crystalline entity said to exist simultaneously across multiple dimensions. Its mere presence warps the fabric of reality.",
+    "images": {
+      "small": "/cards/nebulon.png",
+      "large": "/cards/nebulon.png"
+    },
+    "abilities": [
+      { "name": "Dimensional Rift", "text": "Once during your turn, you may look at the top 3 cards of your deck and put them back in any order.", "type": "Ability" }
+    ],
+    "attacks": [
+      { "name": "Prism Beam", "damage": "60", "cost": ["Psychic", "Colorless"], "convertedEnergyCost": 2, "text": "This attack does 20 damage to 1 of your opponent's Benched Aethermon." },
+      { "name": "Reality Shatter", "damage": "150", "cost": ["Psychic", "Psychic", "Colorless", "Colorless"], "convertedEnergyCost": 4, "text": "Discard 2 Energy attached to this Aethermon." }
+    ],
+    "weaknesses": [{ "type": "Darkness", "value": "×2" }],
+    "retreatCost": ["Colorless", "Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-glaceon",
+    "name": "Frostweaver",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "70",
+    "types": ["Water"],
+    "number": "027",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "It weaves intricate patterns of frost in the air, creating shields of ice to protect its allies.",
+    "images": {
+      "small": "/cards/aquafire.png",
+      "large": "/cards/aquafire.png"
+    },
+    "attacks": [
+      { "name": "Frost Shield", "damage": "20", "cost": ["Water"], "convertedEnergyCost": 1, "text": "During your opponent's next turn, this Aethermon takes 20 less damage." },
+      { "name": "Ice Shard", "damage": "45", "cost": ["Water", "Colorless"], "convertedEnergyCost": 2, "text": "" }
+    ],
+    "weaknesses": [{ "type": "Lightning", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-embercrest",
+    "name": "Embercrest",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "80",
+    "types": ["Fire"],
+    "number": "028",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "A proud fire-crested raptor that perches atop active volcanoes, feeding on thermal updrafts.",
+    "images": {
+      "small": "/cards/solaris.png",
+      "large": "/cards/solaris.png"
+    },
+    "attacks": [
+      { "name": "Flame Charge", "damage": "30", "cost": ["Fire"], "convertedEnergyCost": 1, "text": "Search your deck for a Solar Energy card and attach it to this Aethermon." },
+      { "name": "Ember Strike", "damage": "60", "cost": ["Fire", "Colorless", "Colorless"], "convertedEnergyCost": 3, "text": "" }
+    ],
+    "weaknesses": [{ "type": "Water", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-thornvine",
+    "name": "Thornvine",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "60",
+    "types": ["Grass"],
+    "number": "029",
+    "artist": "Aether Digital",
+    "rarity": "Common",
+    "flavorText": "A tangled vine creature that ensnares prey with barbed tendrils. It grows stronger in dense forests.",
+    "images": {
+      "small": "/cards/floradon.png",
+      "large": "/cards/floradon.png"
+    },
+    "attacks": [
+      { "name": "Vine Whip", "damage": "20", "cost": ["Grass"], "convertedEnergyCost": 1, "text": "" },
+      { "name": "Thorn Bind", "damage": "30", "cost": ["Grass", "Colorless"], "convertedEnergyCost": 2, "text": "Your opponent's Active Aethermon can't retreat during their next turn." }
+    ],
+    "weaknesses": [{ "type": "Fire", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  },
+  {
+    "id": "apex-voltfang",
+    "name": "Voltfang",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "70",
+    "types": ["Lightning"],
+    "number": "030",
+    "artist": "Aether Digital",
+    "rarity": "Uncommon",
+    "flavorText": "An aggressive electric predator with crackling fangs. It hunts in packs during electrical storms.",
+    "images": {
+      "small": "/cards/voltcore.png",
+      "large": "/cards/voltcore.png"
+    },
+    "attacks": [
+      { "name": "Thunder Fang", "damage": "30", "cost": ["Lightning"], "convertedEnergyCost": 1, "text": "Flip a coin. If heads, your opponent's Active Aethermon is now Paralyzed." },
+      { "name": "Wild Charge", "damage": "60", "cost": ["Lightning", "Colorless", "Colorless"], "convertedEnergyCost": 3, "text": "This Aethermon also does 20 damage to itself." }
+    ],
+    "weaknesses": [{ "type": "Fighting", "value": "×2" }],
+    "retreatCost": ["Colorless"],
+    "set": { "id": "apex", "name": "Genetic Apex", "releaseDate": "2026-05-22" }
+  }
+]
